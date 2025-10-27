@@ -1,0 +1,66 @@
+h2 {
+    color: green;
+}
+
+
+button {
+    color: blue;
+    background-color: chartreuse;
+}
+
+
+body {
+    background-color: rgb(232, 232, 228);
+}
+
+
+#H1 {
+    font-weight: lighter;
+}
+
+
+#H2 {
+    font-weight: bold;
+}
+
+
+#H3 {
+    color: cadetblue;
+    font-weight:bolder ;
+}
+
+
+#H4 {
+    font-weight: 900;
+}
+
+
+.MYCLASS {
+    color: rgb(156, 80, 255);
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+#p1 {
+    font-size: 25px;
+}
+
+
+#p2 {
+    font-size: 50px;
+}
+
+
+#p3 {
+    font-size: 10px;
+}
+
+
+#p4 {
+    line-height: 15px;
+    text-transform:uppercase;
+}

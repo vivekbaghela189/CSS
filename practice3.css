@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(105, 105, 201);
+
+
+}
+
+
+#first {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+}
+
+#Amazon {
+    height: 60px;
+    background-color: black;
+    border: width 10px;
+    border-color:rgb(255, 255, 255);
+
+
+}
+
+#zero {
+    color: rgb(255, 157, 0);
+    font-size: 25PX;
+
+}
+
+#one {
+    color: white;
+    padding-left: 200px;
+}
+
+#two {
+    color: white;
+    padding-left: 200px;
+}
+
+#three {
+    color:white;
+    padding-left: 200px;
+}
+
+#four {
+    padding-left: 200px;
+
+}
+
+
+#five {
+    background-color: yellow;
+    
+    size: 500px;
+}
